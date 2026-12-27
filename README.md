@@ -91,3 +91,8 @@ Licensed under either of:
 - MIT License ([LICENSE-MIT](LICENSE-MIT))
 
 at your option.
+
+## v3.11 Lineage & Authority Notes
+- **Tag Baseline:** `v0.1.0` (`7761383bf991476a57212555ee5d840fb524267e`) remains pinned; no re-tag.
+- **DOI Anchors:** `10.5281/zenodo.24119501`, `10.5281/zenodo.22665852`, and `10.5281/zenodo.23069559` remain unchanged.
+- **Lineage Firewall:** No `v1.4.6-EXEC`, `v1.4.7-EXEC`, `STRAT-DOC-*`, `691f041`, or `v0.1.0-canonical` references permitted.
